@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    background:#111;
+    color:white;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.navbar a:hover{
+    color:yellow;
+}
+
+#app{
+    padding:20px;
+}
+
+/* Grid */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+    gap:20px;
+}
+
+/* Card */
+.card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    border-radius:8px;
+}
+
+/* Buttons */
+button{
+    padding:8px 12px;
+    margin-top:10px;
+    cursor:pointer;
+    border:none;
+    background:#111;
+    color:white;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#333;
+}
+
+/* Product detail */
+.product-detail{
+    display:flex;
+    gap:20px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.product-detail img{
+    width:300px;
+    border-radius:10px;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:40px;
+    background:white;
+    border-radius:10px;
+}
